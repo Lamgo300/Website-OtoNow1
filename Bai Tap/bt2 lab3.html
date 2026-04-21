@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BT1 Lab3 - CSS</title>
+<link rel="stylesheet" href="style1_lab3.css">
+<script>
+    function changeTitleFont() 
+    { 
+        var font = document.getElementById("fontChoices").value; 
+        var weight = document.getElementById("fontWeights").value; 
+        var style = document.getElementById("fontStyles").value; 
+        var size = document.getElementById("fontSizes").value; 
+        var variant = document.getElementById("fontVariants").value; 
+        var color = document.getElementById("colorChoices").value; 
+        
+        document.getElementById("text").style.fontFamily = font; 
+        document.getElementById("text").style.fontWeight = weight; 
+        document.getElementById("text").style.fontStyle = style; 
+        document.getElementById("text").style.fontSize = size; 
+        document.getElementById("text").style.fontVariant = variant; 
+        document.getElementById("text").style.color = color; 
+    }
+</script>
+</head>
+<body>
+    <h1 id="text">Hello World!</h1>
+    <p>Select options below and click "change" to see changing style of "Hello World!"</p>
+    <hr>
+    
+    <p>Change font to: &nbsp;
+        <select id="fontChoices">
+            <option value="Default">Default</option>
+            <option value="Tahoma">Tahoma</option>
+            <option value="Arial">Arial</option>
+            <option value="Verdana">Verdana</option>
+        </select>
+    </p>
+    
+    <p>Change font weight to: &nbsp;
+        <select id="fontWeights">
+            <option value="Normal">Normal</option>
+            <option value="Bold">Bold</option>
+        </select> </p>
+    
+    <p>Change font style to: &nbsp;
+        <select id="fontStyles">
+            <option value="Normal">Normal</option>
+            <option value="Italic">Italic</option>
+        </select>
+    </p>
+    
+    <p>Change font size to: &nbsp;
+        <select id="fontSizes">
+            <option value="16px">Default</option>
+            <option value="12px">12 pixels</option>
+            <option value="32px">32 pixels</option>
+            <option value="48px">48 pixels</option>
+        </select>
+    </p>
+    
+    <p>Change font variants to: &nbsp;
+        <select id="fontVariants"> <option value="Normal">Normal</option>
+            <option value="Small-caps">Small-caps</option>
+        </select>
+    </p>
+    
+    <p>Change color to: &nbsp;
+        <select id="colorChoices">
+            <option value="black">Default</option>
+            <option value="blue">Blue</option>
+            <option value="red">Red</option>
+            <option value="green">Green</option>
+        </select>
+    </p>
+    
+    <input type="button" value="Change" onclick="changeTitleFont()" />
+</body>
+</html>

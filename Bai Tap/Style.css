@@ -1,0 +1,30 @@
+
+    body {
+        font-size: 75%;
+        font-family: verdana, arial, sans-serif;
+        background-image: url('paper.jpg');
+        background-repeat: repeat;
+        background-color: #fffff0;
+        color: #000080;
+        margin: 70px;
+    }
+    h1 { font-size: 200%; }
+    h2 { font-size: 140%; }
+    h3 { font-size: 110%; }
+    
+    table { width: 80%; }
+    table th {
+        background-color: #ADD8E6;
+        text-align: left;
+    }
+    table, th, td {
+        border: 1px solid silver;
+        border-collapse: collapse;
+        padding: 5px;
+    }
+    
+    ul { list-style: circle; }
+    ol { list-style: upper-roman; }
+    
+    a:link { color: #000080; }
+    a:hover { color: #FF0000; }

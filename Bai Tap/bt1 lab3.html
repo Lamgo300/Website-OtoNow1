@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" >
+<title>BT1 Lab3 - CSS</title>
+<link rel="stylesheet" href="" >
+</head>
+<body>
+    <h1>Background color changed</h1>
+    <h5>Click on a button to change the background color of the page.</h5>
+    <input type="button" value="Red" onclick="changeBgColor('red')" />
+    <input type="button" value="Orange" onclick="changeBgColor('orange')" />
+    <input type="button" value="Yellow" onclick="changeBgColor('yellow')" />
+    <input type="button" value="Green" onclick="changeBgColor('green')" />
+    <input type="button" value="Blue" onclick="changeBgColor('blue')" />
+    <input type="button" value="Indigo" onclick="changeBgColor('indigo')" />
+    <input type="button" value="Violet" onclick="changeBgColor('violet')" />
+<script>
+    // JavaScript code to change background color
+    function changeBgColor(color) {
+        document.bgColor = color;
+    }
+</script>
+</body>
+</html>

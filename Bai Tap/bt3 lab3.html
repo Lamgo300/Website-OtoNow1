@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gallery - Lab 3</title>
+<style>
+    /* Phần 1: CSS Dàn trang (Kế thừa kiến thức từ Lab 2) */
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        background-color: #3b506e; /* Màu nền xanh đậm giống hình mẫu */
+        color: white;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 10px 20px;
+    }
+    
+    /* Đường kẻ ngang dưới Header và trên Footer */
+    .header {
+        border-bottom: 1px solid white;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+    .header h1 {
+        margin: 0;
+    }
+
+    /* Dàn 2 cột bằng float: left */
+    .sidebar-left {
+        float: left;
+        width: 15%; /* Cột trái chiếm 15% */
+        border-right: 1px solid white; /* Đường kẻ dọc phân cách */
+        padding-right: 10px;
+        min-height: 500px;
+    }
+    
+    /* Định dạng cho các ảnh nhỏ (thumbnail) */
+    .sidebar-left img {
+        width: 100%;
+        margin-bottom: 10px;
+        border: 2px solid white;
+        cursor: pointer; /* Đổi con trỏ chuột thành hình bàn tay khi di vào ảnh */
+    }
+    .sidebar-left img:hover {
+        border-color: yellow; /* Hiệu ứng hover cho đẹp */
+    }
+
+    .Content {
+        float: left;
+        width: 85%; /* Cột phải chiếm 85% */
+        text-align: center; /* Căn giữa bức ảnh lớn */
+        padding-top: 20px;
+    }
+
+    /* Định dạng cho ảnh lớn */
+    #anhChinh {
+        max-width: 80%;
+        border: 3px solid white;
+    }
+
+    /* Footer chặn float và nằm dưới cùng */
+    .footer {
+        clear: both;
+        border-top: 1px solid white;
+        padding-top: 10px;
+        margin-top: 20px;
+        font-size: 14px;
+    }
+</style>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+
+<script>
+    // Hàm đổi ảnh đã được nâng cấp bằng sức mạnh của jQuery
+    function doiAnh(duongDanMoi) {
+        // Cho ảnh hiện tại mờ dần đi trong 200 mili-giây
+        $("#anhChinh").fadeOut(200, function() {
+            // Sau khi mờ hẳn, thay đường dẫn ảnh mới và cho hiện rõ dần lên
+            $(this).attr("src", duongDanMoi).fadeIn(200);
+        });
+    }
+</script>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Gallery</h1>
+    </div>
+
+    <div class="sidebar-left">
+        <img src="anh/anh1.png.png" onclick="doiAnh('anh/anh1.png.png')" alt="Thumbnail 1" />
+        <img src="anh/anh2.png.png" onclick="doiAnh('anh/anh2.png.png')" alt="Thumbnail 2" />
+        <img src="anh/anh3.png.png" onclick="doiAnh('anh/anh3.png.png')" alt="Thumbnail 3" />
+        <img src="anh/anh4.png.png" onclick="doiAnh('anh/anh4.png.png')" alt="Thumbnail 4" />
+        <img src="anh/anh5.png.png" onclick="doiAnh('anh/anh5.png.png')" alt="Thumbnail 5" />
+    </div>
+
+    <div class="Content">
+        <img id="anhChinh" src="anh1.jpg" alt="Ảnh Lớn" />
+    </div>
+
+    <div class="footer">
+        &copy; 2012. All right reserve. Dong Thap University
+    </div>
+
+</body>
+</html>
